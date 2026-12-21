@@ -1,0 +1,65 @@
+{
+  "mysql": "8.4.8",
+  "session": "/sessions/5c71f6652ea7452baf6add424ec16691",
+  "over_budget": {
+    "status": "over_budget"
+  },
+  "stale": {
+    "status": "needs_confirmation"
+  },
+  "version": 3,
+  "concurrent_requests": 2,
+  "receipts_equal": true,
+  "payment_history": [
+    {
+      "amount": 30,
+      "transaction_type": "payment",
+      "payment_method_id": "gift_card_1"
+    }
+  ],
+  "items": [
+    {
+      "price": 130,
+      "item_id": "black",
+      "options": {},
+      "product_id": "headphones"
+    },
+    {
+      "price": 100,
+      "item_id": "keyboard",
+      "product_id": "keyboard"
+    }
+  ],
+  "graph_rounds": 2,
+  "retrieved": "Modify items",
+  "retrieval_boundary_tests": [
+    {
+      "date": "2025-12-31",
+      "expected": "LAB-2025",
+      "unfiltered": "LAB-2025",
+      "filtered": "LAB-2025"
+    },
+    {
+      "date": "2026-01-01",
+      "expected": "LAB-2026",
+      "unfiltered": "LAB-2025",
+      "filtered": "LAB-2026"
+    },
+    {
+      "date": "2026-12-07",
+      "expected": "LAB-2026",
+      "unfiltered": "LAB-2025",
+      "filtered": "LAB-2026"
+    }
+  ],
+  "deepseek": {
+    "http": 200,
+    "result": {
+      "answer": "Here's the rule on modifying items, per policy (`wiki.md` → \"Modify pending order\"):\n\n1. **Status check first:** An order can only be modified if its status is `pending`, and you must verify the status before acting.\n2. **Allowed modifications:** For a pending order, you can modify:\n   - the shipping address\n   - the payment method\n   - the product item options\n3. **Nothing else** may be changed.\n\nSo changing a product's item options (e.g., color or variant of the headphones) is permitted on a pending order — but only after confirming the order is still pending. Anything outside those three categories is not allowed.\n\nWould you like me to check the status of your pending order or prepare a quote for a modified item option?",
+      "rounds": 2,
+      "tools": [
+        "policy"
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+fastapi==0.165.2
+httpx==0.28.1
+langchain-core==1.9.2
+langchain-openai==1.8.7
+langgraph==1.2.25
+numpy==2.2.0
+pydantic==2.13.5
+PyMySQL[rsa]==1.2.4
+scikit-learn==1.9.1
+uvicorn==0.54.0
